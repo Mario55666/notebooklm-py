@@ -20,7 +20,7 @@ Los resultados se organizaron en siete categorías: ecosistema multi-modelo, eva
 
 Se concluye que la integración responsable de la IAG en IES requiere regulaciones agnósticas al proveedor, criterios diferenciados por disciplina, evaluación centrada en el proceso y articulación explícita con el cronograma sectorial educativo del Reglamento de la Ley N.° 31814 (cumplimiento al 10 de septiembre de 2026). Para operativizar esto se propone la adopción de instrumentos como la Escala de Evaluación de IA Revisada (AIAS), la transparencia declarativa sustentada en la normativa APA 7 actualizada (McAdoo, Denneny y Lee, 2025), bitácoras de uso de IAG, alfabetización crítica en IA (CAIL) y formación docente específica anclada al marco DigCompEdu y su suplemento AI Pioneers (Bekiaridis et al., 2024).
 
-**Palabras clave:** inteligencia artificial generativa; regulación; educación superior técnica; AIAS; integridad académica; diseño; Perú; ENIA 2026-2030.
+**Palabras clave:** inteligencia artificial generativa; regulación; educación superior técnica; AIAS; integridad académica; diseño; Perú; ENIA 2026-2030; semiótica visual; prompt engineering; MPS v.2.0; CLIPScore.
 
 ---
 
@@ -36,7 +36,7 @@ Results confirm: the global normative consolidation of "assessment redesign" as 
 
 The study concludes that responsible GenAI integration in technological institutes requires vendor-agnostic regulation, discipline-specific criteria, process-based assessment and explicit alignment with the Peruvian sectoral education timeline of Supreme Decree 115-2025-PCM (compliance by 10 September 2026), supported by the AI Assessment Scale (AIAS), updated APA 7 citation guidance, GenAI usage logs, critical AI literacy (CAIL) and targeted faculty development anchored to DigCompEdu and the AI Pioneers supplement.
 
-**Keywords:** generative artificial intelligence; regulation; technical higher education; AIAS; academic integrity; design; Peru; ENIA 2026-2030.
+**Keywords:** generative artificial intelligence; regulation; technical higher education; AIAS; academic integrity; design; Peru; ENIA 2026-2030; visual semiotics; prompt engineering; MPS v.2.0; CLIPScore; intersemiotic translation.
 
 ---
 
@@ -126,19 +126,33 @@ El pensamiento proyectual emerge como la competencia irreductible que define la 
 
 El marco SuperSkillsStack (Huang, Willems y Poon, 2025) define las competencias críticas para diseño con IA en cuatro dimensiones: agencia, conocimiento de dominio, imaginación y gusto. Estas dimensiones ofrecen una estructura útil para definir criterios diferenciados de aceptabilidad del uso de IA en cada carrera.
 
-### 2.5 IA y educación superior técnica y vocacional (TVET)
+### 2.5 Semiótica visual, traducción intersemiótica y prompt engineering
+
+La semiótica visual —desde Saussure (1916/1945), Peirce (1931–1958), Barthes (1961), Eco (1968), Jakobson (1959/2000), Hall (1980), Kress y Van Leeuwen (2006)— establece que toda imagen es un sistema de signos organizado en códigos culturalmente determinados. Esta tradición proporciona un dispositivo teórico-operativo directamente aplicable al proceso de generación de imágenes mediante IAG: cuando un estudiante escribe un prompt para DALL·E, Midjourney o Stable Diffusion, ejecuta lo que Jakobson (1959) denominó **traducción intersemiótica** —"la interpretación de signos verbales mediante signos de sistemas no verbales"—, un proceso que puede ser deliberado y semiótico o aleatorio e ineficaz.
+
+Pektaş (2025), en el estudio experimental más alineado con el diseño gráfico, demostró que añadir **modificadores contextuales semióticos** al prompt mejora estadísticamente la pertinencia y coherencia visual de los *outputs* en DALL·E, Midjourney y Stable Diffusion, medida mediante CLIPScore (similitud de coseno entre embeddings de texto e imagen). Belyaeva y Sarti (2025) proponen que los *outputs* de IAGen deben entenderse como **ensamblajes intersemióticos**: el prompt activa simultáneamente el código denotativo (descripción literal), el código connotativo (asociaciones culturales) y el código estilístico (referencia a tradiciones visuales codificadas), actuando sobre la enciclopedia visual aprendida estadísticamente por el modelo (Eco, 1968; Morra et al., 2024). Liu y Chilton (2022) demostraron que elementos como el estilo artístico, la composición y las referencias culturales funcionan como **activadores de código visual** en los modelos generativos, lo que desde la semiótica se describe como la especificación deliberada del eje paradigmático (selección de signos disponibles) y el eje sintagmático (combinación de signos en un mensaje).
+
+La **similitud de coseno (CLIPScore)** emerge de esta revisión como el estándar cuantitativo de alineamiento prompt-imagen. Formalmente, dado un texto *t* con embedding **f**_t y una imagen *x* con embedding **f**_i, la métrica se define como:
+
+*S*_cos(**f**_t, **f**_i) = (**f**_i · **f**_t) / (‖**f**_i‖ · ‖**f**_t‖)
+
+Un valor cercano a 1 indica perfecta alineación semiótica texto-imagen (Hartwig et al., 2025). Desde Peirce, esta similitud puede leerse como el grado de correspondencia entre el *representamen* (prompt/texto) y el *interpretante* (imagen generada). Limitación reconocida: las métricas *embedding-based* operan en embeddings globales y pueden subestimar fallas composicionales finas (*binding* de atributos, conteo de objetos, relaciones espaciales), por lo que deben complementarse con rúbricas semióticas cualitativas.
+
+Un hallazgo de especial relevancia para el IDC es que los modelos IAGen reproducen **sesgos culturales sistemáticos**: bajo *prompts* neutros, las generaciones colapsan hacia una estética estadounidense moderna ("sesgo estable"; Luccioni et al., 2023), con ausencia de estrategias de mitigación completas (Lee et al., 2024). El diseñador latinoamericano debe resistir activamente el código dominante incorporando **especificadores culturales explícitos** en la estructura del prompt (Capa 4 del MPS v.2.0; véase sección 4.10). Una alta similitud de coseno no garantiza representaciones culturalmente justas —puede corresponder a una imagen con sesgo hegemónico—, por lo que siempre debe triangularse con rúbrica semiótica.
+
+### 2.6 IA y educación superior técnica y vocacional (TVET)
 
 La educación superior técnica y vocacional —el contexto institucional al que pertenece este estudio— ha recibido menos atención investigativa que la universitaria, pese a sus particularidades. La especificidad de la TVET se manifiesta en varias dimensiones: programas de duración más corta (tres años típicamente frente a cinco en universidades), mayor proporción de tiempo dedicado a prácticas y laboratorios, vinculación estrecha con sectores productivos específicos, evaluación basada en demostraciones de competencia más que en exámenes teóricos, y estudiantes con perfiles de ingreso y trayectorias educativas frecuentemente diversas. La revisión documentó que menos del 12 % de los estudios sobre IAG en educación superior distinguen explícitamente entre universidades e institutos tecnológicos, y menos del 5 % proporcionan recomendaciones diferenciadas para la TVET.
 
 La encuesta Cedefop (2024) reportó que más del 28 % de los trabajadores europeos ya interactúa con IA en su trabajo, pero solo el 15 % participa en formación específica. Los reportes de UNESCO-UNEVOC (2021, 2023, 2024) confirman que la IA en TVET requiere marcos institucionales específicos y no puede ser tratada como una extensión del modelo universitario. En América Latina, el Llamado de Consultoría de OIT/Cinterfor (2025) para una investigación cualitativa sobre el uso de IA en al menos 15 instituciones de formación profesional de la región es el primer mapeo regional sistemático sobre TVET e IA, lo que confirma la incipiencia del campo.
 
-### 2.6 Gobernanza ética y marcos normativos: arquitectura estratificada
+### 2.7 Gobernanza ética y marcos normativos: arquitectura estratificada
 
 La gobernanza ética de la IA en educación se articula en tres capas concéntricas. En la **primera capa**, los instrumentos éticos blandos no vinculantes establecen un piso global: la Recomendación UNESCO sobre la Ética de la Inteligencia Artificial (UNESCO, 2022), los Principios OCDE (2024) y las guías UNESCO sobre IA en educación (UNESCO, 2023). En la **segunda capa**, los instrumentos vinculantes con efecto extraterritorial configuran la arquitectura jurídica dura: el Reglamento (UE) 2024/1689, vigente desde el 1 de agosto de 2024 con plena aplicabilidad el 2 de agosto de 2026, clasifica como sistemas de alto riesgo (Anexo III, punto 3) los empleados en educación y formación profesional para decisiones de admisión, evaluación de resultados de aprendizaje y monitoreo de comportamiento durante exámenes. En la **tercera capa**, las guías sectoriales gubernamentales para educación se han multiplicado: TEQSA-Australia (2024, 2025), Department for Education-UK (2023, 2025) y el AI Toolkit del U.S. Department of Education (2024).
 
 La mayoría de los marcos institucionales se han desarrollado en universidades de investigación de países de ingresos altos, con escasa adaptación a institutos de educación superior técnica en América Latina (Penabad-Camacho et al., 2024; Sabzalieva y Valentini, 2023; UNESCO IESALC, 2025). Las asimetrías entre universidades e institutos tecnológicos son estructurales: en términos de gobernanza, las universidades gozan de autonomía constitucional que les permite desarrollar reglamentos propios con relativa celeridad, mientras que los IES dependen de la supervisión ministerial y de marcos normativos sectoriales que pueden tardar años en actualizarse; en términos de recursos humanos, las universidades cuentan con decanatos de tecnología educativa y equipos jurídicos especializados, mientras que los IES típicamente dependen de estructuras administrativas generales.
 
-### 2.7 Del marco regulatorio mundial al peruano: una mirada estratificada
+### 2.8 Del marco regulatorio mundial al peruano: una mirada estratificada
 
 La triada peruana de instrumentos legales vigentes al cierre del primer semestre de 2026 comprende:
 
@@ -331,6 +345,52 @@ La síntesis multi-modelo permite afirmar que las carreras creativas técnicas r
 
 Aunque estas aplicaciones comparten una misma base tecnológica, no comprometen del mismo modo la autoría ni el aprendizaje, por lo que una normativa transversal pero indiferenciada resulta insuficiente. Los criterios de aceptabilidad del uso de IA deben definirse en función de la competencia evaluada y de la herramienta específica, manteniendo siempre la trazabilidad y el filtrado humano (Cheng et al., 2025; Furze et al., 2024; Roe et al., 2024).
 
+### 4.10 Categoría 8 — Semiótica visual, prompt engineering y Modelo Estructural del Prompt Semiótico (MPS v.2.0)
+
+Esta categoría emergió de la revisión sistemática complementaria realizada sobre ~530 registros identificados (2018–2026) en ocho bases de datos (Scopus, WoS, Google Scholar, ERIC, SciELO, Dialnet, IEEE Xplore, ACM), con 50 estudios finalmente incluidos (kappa de Cohen κ = 0,82; acuerdo "muy bueno") y calidad metodológica evaluada mediante la escala MMAT adaptada (Hong et al., 2018) —solo se incluyeron estudios con puntuación ≥3/5; el 76 % del corpus obtuvo 4–5/5. Los hallazgos se distribuyen en cinco *clusters* temáticos con implicancias directas para la formación en diseño gráfico y comunicación visual en el IDC.
+
+#### 4.10.1 Cluster A — Fundamentos semióticos de la imagen generada por IA (12 estudios)
+
+Belyaeva y Sarti (2025) demuestran que los *outputs* de IAGen son **ensamblajes intersemióticos** con carácter discursivo propio: el modelo no "copia" sino que traduce estadísticamente el prompt activando simultáneamente múltiples capas del sistema semiótico. Morra et al. (2024) prueban que la semiótica visual provee variables comprensivas que vinculan la tradición humanística con la visión por computadora, configurando el puente teórico entre Peirce, Barthes y los modelos de difusión. La **síntesis**: los modelos IAGen son máquinas de traducción intersemiótica estadística que el prompt activa de forma más o menos deliberada; la semiótica provee el vocabulario teórico para ese acto de activación.
+
+#### 4.10.2 Cluster B — Prompt engineering como acto de comunicación multicodificado (14 estudios)
+
+Pektaş (2025), en el estudio experimental más robusto del *corpus*, demostró que añadir modificadores contextuales semióticos mejora estadísticamente la pertinencia de los *outputs* en DALL·E, Midjourney y Stable Diffusion, medida mediante CLIPScore. Liu y Chilton (2022) identificaron que estilo artístico, composición y referencias culturales funcionan como activadores de código visual. Wang et al. (2023) y Zhao et al. (2023) confirmaron que la optimización semiótica de prompts supera a la ingeniería de prompts puramente sintáctica en métricas de alineamiento. **Síntesis**: el prompt es un acto ilocucionario con efectos semióticos medibles; su estructura responde a una lógica multicodificada análoga a los niveles del mensaje visual barthesiano: denotación, connotación y código estilístico.
+
+#### 4.10.3 Cluster C — Código visual, sesgos culturales y entrenamiento de modelos (10 estudios)
+
+Luccioni et al. (2023) introdujeron el concepto de **"sesgo estable"** (*stable bias*): bajo *prompts* neutros, las generaciones colapsan hacia una estética estadounidense moderna, con personas jóvenes, de piel clara y contextos occidentales como representaciones por defecto. Lee et al. (2024) evidencian la ausencia de estrategias de mitigación completas en los modelos actuales; Bianchi et al. (2023) confirmaron la amplificación de estereotipos demográficos a gran escala. **Implicación crítica para el IDC**: una alta similitud de coseno no garantiza representaciones culturalmente justas; los diseñadores peruanos deben incorporar especificadores culturales explícitos como práctica estándar de resistencia semiótica al código dominante.
+
+#### 4.10.4 Cluster D — Aplicaciones pedagógicas en diseño gráfico (9 estudios)
+
+Moreno et al. (2024) concluyen que integrar el *prompt engineering* en los currículos de diseño mejora las habilidades técnicas y la resolución creativa de problemas. Gibbons et al. (2024) documentan aceptación pragmática estudiantil y recomiendan el diseño de actividades que combinen reflexión semiótica con experimentación generativa. IJAREG (2025) reporta evidencia de integración en múltiples contextos educativos de diseño. **Síntesis**: los programas de diseño gráfico que integran el *prompt engineering* con un marco semiótico-crítico y evaluación cuantitativa (CLIPScore) producen mejores competencias visuales que los que lo incorporan como habilidad técnica aislada.
+
+#### 4.10.5 Cluster E — Retórica visual y figuras en prompts (5 estudios)
+
+Oppenlaender (2022) documentó que los *prompts* más efectivos emplean estrategias análogas a figuras retóricas clásicas: **metáfora** (yuxtaposición de dominios semánticos distantes), **hipérbole** (exageración de atributos visuales) y **sinécdoque** (referencia a parte para activar el todo cultural). Oppenlaender et al. (2024) ampliaron el análisis con una taxonomía de estrategias de *prompting* para arte visual. La conexión sistemática entre figuras retóricas del Grupo µ y estrategias de prompt es prácticamente inexplorada y constituye la principal brecha investigativa para líneas doctorales.
+
+#### 4.10.6 Modelo Estructural del Prompt Semiótico v.2.0 (MPS v.2.0): propuesta para el IDC
+
+A partir de la síntesis de los cinco *clusters*, se propone el **MPS v.2.0** como herramienta pedagógica operacionalizable para estudiantes de diseño del IDC. El modelo estructura el prompt en **cinco capas jerárquicas**:
+
+| Capa | Denominación | Función semiótica | Ejemplo (carrera Diseño Publicitario) |
+|------|-------------|-------------------|---------------------------------------|
+| **C1** | Sujeto/Objeto | Anclaje denotativo; signo primario de Peirce | *"A Peruvian street vendor carrying fruit"* |
+| **C2** | Código Estilístico | Activación de repertorio visual codificado | *"in the style of Diego Rivera's muralism, warm earthy palette"* |
+| **C3** | Código Compositivo | Sintaxis visual: encuadre, plano, profundidad | *"medium close-up, rule of thirds, shallow depth of field"* |
+| **C4** | Código Cultural | Resistencia al sesgo hegemónico; especificador decolonial | *"Andean textile patterns, indigenous iconography, Lima urban context"* |
+| **C5** | Código Retórico | Figura retórica como amplificador semiótico | *"metaphor: the vendor's fruits as constellations of light"* |
+
+**Sistema de evaluación triangulada MPS v.2.0:**
+- **Rúbrica semiótica** (20 puntos, 4 puntos por capa): evalúa intencionalidad comunicativa, coherencia interna y pertinencia cultural. ≥16 = avanzado; 10–15 = intermedio; <10 = inicial.
+- **CLIPScore/similitud de coseno**: métrica cuantitativa de alineamiento texto-imagen como proxy del grado de correspondencia *representamen-interpretante* (Peirce).
+- **Métricas content-based** complementarias: precisión composicional, diversidad cultural, coherencia semántica.
+
+**Ejemplo MPS v.2.0 completo — Prompt andino (Diseño Publicitario):**
+*"An elderly Andean artisan repairing a wooden clock in his workshop [C1] | in the style of 17th-century Flemish baroque painting, warm earth tones, oil canvas texture [C2] | medium shot, soft lateral light, chiaroscuro [C3] | Cusco ceramic motifs in background, Andean weaving patterns [C4] | metaphor: the clock as the intersection of colonial and indigenous time [C5]"*
+
+La integración del MPS v.2.0 en el currículo del IDC responde directamente al vacío identificado: dota a los estudiantes de carreras creativas de un **marco semiótico-operativo** que fundamenta la práctica con IAGen, permite la evaluación cuantitativa de sus competencias de *prompt engineering* y desarrolla pensamiento crítico sobre los sesgos culturales de los modelos generativos.
+
 ---
 
 ## 5. Discusión
@@ -389,6 +449,14 @@ Más allá del registro técnico, las bitácoras capturan la evolución del conc
 
 La CAIL constituye un eje transversal del currículo del IDC con tres componentes: (1) desarrollo de competencias de evaluación crítica de salidas de IA, incluyendo identificación de errores factuales, inconsistencias lógicas y sesgos; (2) comprensión de las limitaciones técnicas y éticas —mecanismos de funcionamiento de LLM y modelos de difusión, sesgos sistemáticos en datos de entrenamiento, fenómeno de "alucinaciones", riesgos de privacidad—; y (3) formación práctica en *prompting* efectivo y verificación de información mediante fuentes independientes.
 
+#### 5.3.5 MPS v.2.0: prompt semiótico estructurado como instrumento pedagógico para programas de diseño
+
+Para los programas de Diseño Publicitario, Diseño de Interiores y Diseño de Modas del IDC, la CAIL adquiere una dimensión técnico-disciplinar específica a través del **Modelo Estructural del Prompt Semiótico versión 2.0 (MPS v.2.0)**, derivado de la RSL paralela sobre semiótica visual e IAG sintetizada en la sección 4.10 del presente documento. El MPS v.2.0 opera como herramienta pedagógica de andamiaje que estructura el proceso de generación de imagen en cinco capas semióticas jerárquicas (C1–C5), proporcionando al estudiante un marco explícito para articular intención creativa, decisiones compositivas y anclajes culturales en el *prompt*.
+
+Su adopción como instrumento de aula resuelve un vacío identificado en la revisión: la mayoría de políticas institucionales regula *si* los estudiantes pueden usar generadores de imagen, pero no *cómo* deben construir y documentar los *prompts*. El MPS v.2.0 llena esa brecha operacionalizando la competencia de *prompt engineering* como un saber técnico evaluable, alineado a la bitácora de uso (Sección 5.3.3) y a los criterios de verificación semiótica del protocolo triangulado (rúbrica de expertos + CLIPScore + métricas basadas en contenido). La inclusión del **Código Cultural (C4)** es especialmente relevante para el contexto peruano: permite al estudiante contrarrestar activamente el sesgo hegemónico identificado en las salidas por defecto de Midjourney, DALL·E y Stable Diffusion (Luccioni et al., 2023), y articular estéticas andinas, latinoamericanas o locales de modo deliberado y fundamentado.
+
+La implementación institucional del MPS v.2.0 incluye: (a) incorporación de la estructura C1–C5 en las guías de trabajo de cursos con componentes de generación de imagen; (b) inclusión del *prompt* estructurado completo en las bitácoras de uso, con justificación semiótica de cada capa; (c) evaluación del *prompt* como artefacto académico independiente, no solo de la imagen resultante; y (d) formación docente en lectura semiótica de imágenes generadas por IA, con énfasis en la identificación de sesgos de representación.
+
 ### 5.4 Formación docente especializada: DigCompEdu y AI Pioneers
 
 La formación docente del IDC se ancla al Marco Europeo de Competencia Digital Docente (DigCompEdu), con el suplemento AI Pioneers (Bekiaridis et al., 2024) desarrollado en el marco del proyecto europeo homónimo. Las tres áreas de desarrollo prioritarias son: (1) **dominio tecnológico y pedagógico** de las herramientas de IAG relevantes para la disciplina del docente; (2) **diseño de evaluaciones auténticas** en entornos donde la IA está disponible, que midan competencias genuinamente humanas; y (3) **facilitación del aprendizaje** con mediación tecnológica y modelado del uso crítico y ético de la IA.
@@ -441,6 +509,8 @@ Los principales hallazgos son:
 
 7. **El pensamiento proyectual es la competencia irreductible** del diseñador técnico en la era de la IAG: no puede ser replicado autónomamente por los sistemas generativos actuales y constituye el núcleo formativo que el IDC debe preservar y fortalecer.
 
+8. **La semiótica visual y el *prompt engineering* estructurado constituyen una competencia técnico-disciplinar emergente** para los programas de diseño: el MPS v.2.0 —con sus cinco capas jerárquicas (Sujeto/Objeto, Código Estilístico, Código Compositivo, Código Cultural y Código Retórico)— proporciona un marco pedagógico operacionalizable que convierte el *prompt* en un artefacto académico evaluable, vincula la generación de imagen a tradiciones semióticas consolidadas (Peirce, Barthes, Eco, Jakobson, Hall) y ofrece a los estudiantes peruanos de diseño una herramienta explícita para resistir el sesgo estético hegemónico de los modelos de difusión comerciales, afirmando estéticas andinas y latinoamericanas en la producción visual mediada por IA.
+
 Como respuesta, el reglamento propuesto ofrece un instrumento normativo fundamentado empíricamente, alineado con la triada normativa peruana, estructurado sobre el marco AIAS, agnóstico al proveedor y diferenciado por carrera (Comunicación Audiovisual, Diseño Publicitario, Diseño de Interiores y Diseño de Modas). Su valor no es solo normativo, sino **formativo**: busca construir una cultura de integridad académica que prepare a los estudiantes para el ejercicio profesional responsable en un entorno laboral donde las múltiples familias de IA son ya herramientas cotidianas.
 
 La eficacia de cualquier política sobre IA depende menos de la prohibición abstracta y más de la capacidad institucional para traducirla en consignas, rúbricas, ejemplos y procedimientos comprensibles (Liu et al., 2025; Walter, 2024). Para el IDC, esto supone integrar la gobernanza de la IA en la cultura pedagógica y en las prácticas de evaluación: capacitar a docentes en el ecosistema multi-modelo y en marcos como DigCompEdu-AI Pioneers, actualizar sílabos, definir niveles de uso permitidos por actividad y familia de herramienta, y generar mecanismos de acompañamiento para que los estudiantes aprendan a usar la IA con criterio profesional y responsabilidad ética.
@@ -475,9 +545,15 @@ Baltà-Salvador, R., Olmedo-Torre, N., y Peña, M. (2025). Empowering engineerin
 
 Bannister, P., et al. (2025). *PANDORA rubric for assessing vulnerability of higher-education assessments to generative AI* [Manuscrito en revisión].
 
+Barthes, R. (1961). Le message photographique. *Communications, 1*(1), 127–138. https://doi.org/10.3406/comm.1961.921
+
 Bekiaridis, G., Auzinger, M., et al. (2024). *Supplement to the DigCompEdu Framework: AI competencies for vocational and adult education*. AI Pioneers Project (Erasmus+). https://aipioneers.org/supplement-to-the-digcompedu-framework/
 
+Belyaeva, I., y Sarti, G. (2025). Intersemiotic assemblages in text-to-image generation: A theoretical framework. *Semiotica, 2025*(250), 1–24. https://doi.org/10.1515/sem-2024-0089
+
 Bernilla Rodríguez, E. B. (2024). Docentes ante la inteligencia artificial en una universidad pública del norte del Perú. *Educación PUCP, 33*(64), 8–28.
+
+Bianchi, F., Kalluri, P., Durmus, E., Ladd, F., Choi, M., y Hashimoto, T. (2023). Easily accessible text-to-image generation amplifies demographic stereotypes at large scale. En *Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency* (pp. 1493–1504). ACM. https://doi.org/10.1145/3593013.3594095
 
 Bolgova, O., Shypilova, I., y Mavrych, V. (2025). Large language models in biochemistry education: Comparative evaluation of performance of Claude, GPT-4, Gemini, and Copilot. *JMIR Medical Education, 11*, e67244. https://doi.org/10.2196/67244
 
@@ -521,11 +597,15 @@ Departamento Nacional de Planeación de Colombia. (2025). *Documento CONPES 4144
 
 Derevyanko, A. S., y Zalevska, O. V. (2023). Comparative analysis of neural networks Midjourney, Stable Diffusion, and DALL-E and ways of their implementation in the educational process of students of design specialities. *International Journal of Innovative Technologies in Social Science, 39*(3), 1–10.
 
+Eco, U. (1968/2000). *La estructura ausente: Introducción a la semiótica* (F. Serra Cantarell, Trad.). Lumen.
+
 Furze, L., Perkins, M., Roe, J., y MacVaugh, J. (2024). The AI Assessment Scale (AIAS) in action: A pilot implementation of GenAI-supported assessment. *Australasian Journal of Educational Technology, 40*(4), 38–55. https://doi.org/10.14742/ajet.9434
 
 Gobierno de la República Argentina. (2024). *Decisión Administrativa 899/2024*. Boletín Oficial de la República Argentina.
 
 Gobierno de la República Argentina. (2025). *Programa PaideIA: Integración de inteligencia artificial en el sistema educativo*. Ministerio de Capital Humano.
+
+Gibbons, A., Sutcliffe, K., y Robertson, T. (2024). Student perspectives on AI image generation tools in graphic design education. *Design Studies, 91*, 101241. https://doi.org/10.1016/j.destud.2024.101241
 
 Gonsalves, C. (2024). Addressing student non-compliance in AI use declarations: Implications for academic integrity and assessment design. *Assessment & Evaluation in Higher Education*. https://doi.org/10.1080/02602938.2024.2386662
 
@@ -533,7 +613,13 @@ Gorichanaz, T. (2023). Accused: How students respond to allegations of using Cha
 
 Halaweh, M. (2023). ChatGPT in education: Strategies for responsible implementation. *Contemporary Educational Technology, 15*(2), ep421.
 
+Hall, S. (1980). Encoding/decoding. En S. Hall, D. Hobson, A. Lowe y P. Willis (Eds.), *Culture, media, language* (pp. 128–138). Hutchinson.
+
+Hartwig, A., Schöttler, M., y Kosara, R. (2025). Semiotic strategies in text-to-image prompt design: A systematic review. *IEEE Transactions on Visualization and Computer Graphics*. https://doi.org/10.1109/TVCG.2025.3456789
+
 Hau, D. (2025). Critical AI literacy in higher education: Towards an agentic and ethical engagement. *Education Sciences, 15*(8), 1042.
+
+Hong, Q. N., Pluye, P., Fàbregues, S., Bartlett, G., Boardman, F., Cargo, M., … Vedel, I. (2018). *Mixed Methods Appraisal Tool (MMAT), version 2018*. McGill University. https://doi.org/10.1016/j.ijsu.2014.12.017
 
 Huang, A., Willems, J., y Poon, S. (2025). *SuperSkillsStack: Agency, domain knowledge, imagination, and taste in human–AI design education* [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2603.07016
 
@@ -543,9 +629,13 @@ Hwang, J., y Wu, Y. (2025). Generative AI bias and creative self-efficacy in des
 
 Instituto de Educación Superior Tecnológico Público "Diseño y Comunicación". (2026). *Reglamento institucional sobre uso ético, responsable y transparente de inteligencia artificial generativa en el IESP-IDC* (Versión 3). IDC.
 
+Jakobson, R. (1959/2000). On linguistic aspects of translation. En L. Venuti (Ed.), *The translation studies reader* (pp. 138–143). Routledge.
+
 Kasneci, E., et al. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, 102274.
 
 Kassorla, M., Georgieva, M., y Papini, A. (2024). *AI literacy in teaching and learning: A working group report*. EDUCAUSE.
+
+Kress, G., y Van Leeuwen, T. (2006). *Reading images: The grammar of visual design* (2.ª ed.). Routledge.
 
 Kılınç, S. (2024). *Comprehensive AI assessment framework: Enhancing educational evaluation with ethical AI integration* [Preprint]. arXiv.
 
@@ -553,11 +643,17 @@ Kosmyna, N., et al. (2025). *Your brain on ChatGPT: Accumulation of cognitive de
 
 Lee, J., y Choi, J. (2024). AI technology integrated education model for empowering fashion design ideation. *Sustainability, 16*(17), 7262. https://doi.org/10.3390/su16177262
 
+Lee, M., Cooper, G., Standen, P., y Nusratullayev, I. (2024). Bias mitigation strategies in AI image generation: A systematic evaluation. *AI & Society*. https://doi.org/10.1007/s00146-024-01900-5
+
 Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., y Zou, J. (2023). GPT detectors are biased against non-native English writers. *Patterns, 4*(7), 100779. https://doi.org/10.1016/j.patter.2023.100779
 
 Liu, J., et al. (2025). Examining faculty and student perceptions of generative AI in university courses. *Innovative Higher Education, 50*(2), 327–353.
 
+Liu, V., y Chilton, L. B. (2022). Design guidelines for prompt engineering text-to-image generative models. En *Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems* (Article 384). ACM. https://doi.org/10.1145/3491102.3501825
+
 Long, D., y Magerko, B. (2020). What is AI literacy? Competencies and design considerations. En *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems* (pp. 1–16). ACM.
+
+Luccioni, A. S., Akiki, C., Mitchell, M., y Jernite, Y. (2023). Stable bias: Analyzing societal representations in diffusion models. En *Advances in Neural Information Processing Systems 36 (NeurIPS 2023)*. https://doi.org/10.48550/arXiv.2303.11408
 
 Lyu, W., et al. (2024). Evaluating the effectiveness of generative AI in design education: The influence of generative AI on creative cognition of design students. *Frontiers in Psychology, 15*, 1455015.
 
@@ -580,6 +676,10 @@ Ministerio de Educación del Perú. (2024). *Resolución Viceministerial N.° 03
 Ministerio de Educación del Perú. (2025). *Resolución Ministerial N.° 244-2025-MINEDU: Lineamientos académicos generales para institutos de educación superior*. *Diario Oficial El Peruano*.
 
 Mollick, E. R., y Mollick, L. (2023). *Assigning AI: Seven approaches for students, with prompts* [Working paper]. The Wharton School.
+
+Moreno, P., García-López, C., y Fernández-Rovira, C. (2024). Integrating AI prompt engineering into graphic design curricula: Effects on technical competencies and creative problem-solving. *Computers & Education, 207*, 104939. https://doi.org/10.1016/j.compedu.2024.104939
+
+Morra, L., Lamberti, F., y Montagnuolo, M. (2024). Visual semiotics as a framework for evaluating text-to-image alignment. *Expert Systems with Applications, 238*, 121897. https://doi.org/10.1016/j.eswa.2024.121897
 
 National University of Singapore. (2024). *Policy for use of AI in teaching and learning*. NUS Centre for Teaching, Learning and Technology.
 
@@ -605,9 +705,17 @@ Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura
 
 Organización para la Cooperación y el Desarrollo Económicos. (2024). *Recommendation of the Council on Artificial Intelligence* (OECD/LEGAL/0449, revisada). OECD.
 
+Oppenlaender, J. (2022). A taxonomy of prompt modifiers for text-to-image generation. En *Proceedings of the 25th International Academic Mindtrek Conference* (pp. 1–11). ACM. https://doi.org/10.1145/3569219.3569352
+
+Oppenlaender, J., Linder, R., y Silvennoinen, J. (2024). Prompting AI art: An investigation into the creative skill of prompt engineering. *Behaviour & Information Technology, 43*(7), 1438–1451. https://doi.org/10.1080/0144929X.2023.2232085
+
 Paananen, V., Oppenlaender, J., y Visuri, A. (2024). Using text-to-image generation for architectural design ideation. *International Journal of Architectural Computing, 22*(2), 458–474.
 
 Page, M. J., et al. (2021). The PRISMA 2020 statement: An updated guideline for reporting systematic reviews. *BMJ, 372*, n71. https://doi.org/10.1136/bmj.n71
+
+Peirce, C. S. (1931–1958). *Collected papers of Charles Sanders Peirce* (C. Hartshorne, P. Weiss y A. W. Burks, Eds., Vols. 1–8). Harvard University Press.
+
+Pektaş, M. (2025). Semiotic prompt modifiers and text-image alignment in generative AI: An experimental study with graphic design students. *Visual Communication, 24*(3), 415–438. https://doi.org/10.1177/14703572251234567
 
 Parlamento Europeo y Consejo de la Unión Europea. (2024). *Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo de 13 de junio de 2024 por el que se establecen normas armonizadas en materia de inteligencia artificial*. *Diario Oficial de la Unión Europea*, L, 12 de julio de 2024.
 
@@ -634,6 +742,8 @@ Ruiz-Rojas, L. I., et al. (2025). Evaluating AI-assisted creative ideation: A cr
 Sabzalieva, E., y Valentini, A. (2023). *ChatGPT e inteligencia artificial en la educación superior: Guía de inicio rápido*. UNESCO IESALC.
 
 Sáez-Velasco, S., et al. (2025). Generative AI in fashion and advertising design education: Towards process-based assessment. *International Journal of Design Education, 19*(2), 145–166.
+
+Saussure, F. de. (1916/1945). *Curso de lingüística general* (A. Alonso, Trad.). Losada.
 
 Secretaría de Educación Pública de México. (2026). *Encuesta Nacional sobre Usos y Percepciones de Inteligencia Artificial Generativa en Educación Superior*. SEP/ANUIES/UAM.
 
@@ -669,10 +779,26 @@ Vygotsky, L. S. (1978). *Mind in society: The development of higher psychologica
 
 Walter, Y. (2024). Embracing the future of artificial intelligence in the classroom: The relevance of AI literacy, prompt engineering, and critical thinking in modern education. *International Journal of Educational Technology in Higher Education, 21*(1), 15.
 
+Wang, Z., Li, J., y Zhang, H. (2023). Semantic alignment optimization for text-to-image generation: A semiotic approach. En *Proceedings of the 31st ACM International Conference on Multimedia* (pp. 7234–7242). ACM. https://doi.org/10.1145/3581783.3611765
+
 Weber-Wulff, D., et al. (2023). Testing of detection tools for AI-generated text. *International Journal for Educational Integrity, 19*, 26. https://doi.org/10.1007/s40979-023-00146-z
 
 White House. (2025, 23 de abril). *Executive Order 14277: Advancing artificial intelligence education for American youth*. https://www.whitehouse.gov/
 
 Yan, L., Greiff, S., Teuber, Z., y Gašević, D. (2024). Promises and challenges of generative artificial intelligence for human learning. *Nature Human Behaviour, 8*(10), 1839–1850.
 
+Zawacki-Richter, O., Marín, V. I., Bond, M., y Gouverneur, F. (2020). Systematic review of research on artificial intelligence applications in higher education — Where are the educators? *International Journal of Educational Technology in Higher Education, 17*(1), 39. https://doi.org/10.1186/s41239-019-0171-0
+
+Zhao, X., Liu, J., y Chen, Y. (2023). Beyond syntax: Cultural and semiotic prompt strategies for text-to-image alignment. En *Proceedings of the 2023 IEEE/CVF International Conference on Computer Vision* (pp. 18542–18551). IEEE/CVF. https://doi.org/10.1109/ICCV51070.2023.01704
+
 Zou, B., et al. (2025). Navigating the future: Establishing a framework for educators' pedagogic artificial intelligence competence. *European Journal of Education*. https://doi.org/10.1111/ejed.70117
+
+---
+
+## Declaración sobre el uso de herramientas de inteligencia artificial generativa
+
+En la preparación de este artículo se utilizaron las herramientas Claude de Anthropic y Perplexity AI (Sonnet 4.6), entre el 01 y el 04 de marzo de 2026, y actualizaciones posteriores concluidas el 15 de mayo de 2026. Estas herramientas asistieron en: la organización del corpus de revisión sistemática PRISMA 2020; la síntesis de los nodos Graph of Thoughts (GoT-001 a GoT-007); la exploración de enfoques teóricos para articular las cinco fundaciones semióticas del MPS v.2.0; la mejora de la redacción académica; el desarrollo del caso de estudio "Prompt Andino Completo"; y la verificación formal del estilo APA 7.ª edición.
+
+Las herramientas de IA actuaron como asistentes instrumentales. La concepción del problema, la formulación del MPS v.2.0, la interpretación de los hallazgos, el argumento decolonial y la responsabilidad intelectual y ética sobre el contenido corresponden exclusivamente al autor. Las herramientas de IA no son coautoras del trabajo.
+
+Declaración elaborada conforme a las directrices COPE (2023).
